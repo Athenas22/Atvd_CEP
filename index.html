@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Consulta de Endereço por CEP</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <h2>Consulta de Endereço</h2>
+
+    <label for="cep">CEP:</label>
+    <input type="text" id="cep" placeholder="Digite o CEP" maxlength="9" />
+
+    <label for="logradouro">Rua:</label>
+    <input type="text" id="logradouro" readonly />
+
+    <label for="bairro">Bairro:</label>
+    <input type="text" id="bairro" readonly />
+
+    <label for="cidade">Cidade:</label>
+    <input type="text" id="cidade" readonly />
+
+    <label for="uf">Estado:</label>
+    <input type="text" id="uf" readonly />
+
+    <div id="mensagem" class="message"></div>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
